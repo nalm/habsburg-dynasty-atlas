@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+
+Sitemap: https://habsburg-dynasty-atlas.vercel.app/sitemap.xml
